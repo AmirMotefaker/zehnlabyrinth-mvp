@@ -79,6 +79,21 @@ func _ui() -> void:
 	actions.add_child(_make_button("مرحله بعد", _next))
 	stack.add_child(actions)
 
+	# فوتر نسخه — هر ریلز فقط با تغییر application/config/version در project.godot
+	var footer := Label.new()
+	var ver := str(ProjectSettings.get_setting("application/config/version", "dev"))
+	footer.text = "نسخهٔ %s" % NeyroTheme.to_persian_digits(ver)
+	footer.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	NeyroTheme.apply_fa_label(footer, 24, 500)
+	footer.add_theme_color_override("font_color", NeyroTheme.TEXT_MUTED)
+	footer.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
+	footer.offset_left = 58
+	footer.offset_right = -58
+	footer.offset_bottom = -22
+	footer.offset_top = -62
+	footer.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	root.add_child(footer)
+
 func _on_piece(index: int) -> void:
 	session.rotate_piece(index)
 

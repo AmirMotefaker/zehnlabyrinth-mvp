@@ -1,6 +1,6 @@
 # ROADMAP — NEYRO / هزارتوی ذهن (zehnlabyrinth-mvp)
 
-> آخرین به‌روزرسانی: ۲۰۲۶-۱۱-۳۰ · نسخه فعلی: **0.1.0** (فقط در `phaser/package.json`)
+> آخرین به‌روزرسانی: ۲۰۲۶-۱۲-۰۱ · نسخه فعلی: **0.1.1** (`godot/project.godot` — منبع یگانه نسخه)
 
 ## وضعیت فعلی (بررسی ۲۰۲۶-۱۱-۳۰)
 
@@ -22,9 +22,9 @@
 **پس از فاز ۱ (هدف):** نسخه در خود بازی نمایش داده می‌شود (فوتر منوی اصلی) و برچسب git دارد — یعنی «چک نسخه» یک نگاه کافی است.
 
 ## فاز ۱ — شفافیت نسخه و انتشار (حداکثر ۱ هفته)
-- [ ] افزودن `version` به `godot/project.godot` و نمایش نسخه در فوتر منو (وب + دسکتاپ)
-- [ ] نمایش نسخه در فوتر هر ۴ سطح وب (Godot/PWA، legacy، phaser، phaser-preview)
-- [ ] شروع tagging: `v0.1.0` به کامیت فعلی، از این بعد هر release یک tag و یک بخش CHANGELOG.md
+- [x] افزودن `version` به `godot/project.godot` و نمایش نسخه در فوتر منو (وب + دسکتاپ) ✅ v0.1.1
+- [x] نمایش نسخه در فوتر هر ۴ سطح وب (Godot/PWA، legacy، phaser، phaser-preview) ✅ v0.1.1
+- [x] شروع tagging: `v0.1.0` (بازنشانی به کامیت ۲۰۲۶-۰۹-۱۴) + `v0.1.1` (شفافیت نسخه) + [CHANGELOG.md](CHANGELOG.md)
 - [ ] merge برنچ `feat/rc-finalization-p0` پس از QA (اسکریپت‌های `scripts/dev/issue-*.mjs`)
 - [ ] بستن issues منسوخ (۳۳ issue باز — یک‌بار housekeeping)
 

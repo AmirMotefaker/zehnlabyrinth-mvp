@@ -1,5 +1,10 @@
 # NEYRO
 
+[![Release](https://img.shields.io/github/v/release/AmirMotefaker/zehnlabyrinth-mvp)](https://github.com/AmirMotefaker/zehnlabyrinth-mvp/releases)
+[![Roadmap](https://img.shields.io/badge/roadmap-ROADMAP.md-58e3dd)](ROADMAP.md)
+[![Changelog](https://img.shields.io/badge/changelog-CHANGELOG.md-c8d7fb)](CHANGELOG.md)
+[![Play](https://img.shields.io/badge/▶_بازی_آنلاین-GitHub_Pages-3de7dc)](https://amirmotefaker.github.io/zehnlabyrinth-mvp/)
+
 A bilingual, cross-platform spatial-light puzzle game built in Godot, with a standalone Web prototype maintained in parallel during the migration period.
 
 ## Play online
@@ -53,10 +58,11 @@ For every user-visible gameplay, UI, copy, scoring, progression, localisation or
 
 Godot-only infrastructure changes such as export tooling, engine upgrades or native packaging do not require a standalone Web code change, but must still preserve the Web surface.
 
-## Current work
+## Roadmap & current work
 
-- Global roadmap: #29
+- 📋 **نقشهٔ راه کامل:** [ROADMAP.md](ROADMAP.md) — فاز ۱ (شفافیت نسخه) ✅ · فاز ۲ (مهاجرت Godot-only، #29) در جریان · فاز ۳ (PWA + موبایل) · فاز ۴ (انتشار عمومی)
 - Persian typography + visual parity correction: #35
+- تاریخچهٔ نسخه‌ها: [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/AmirMotefaker/zehnlabyrinth-mvp/releases)
 
 ## Repository layout
 

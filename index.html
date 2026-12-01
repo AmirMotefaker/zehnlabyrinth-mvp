@@ -203,3 +203,12 @@ loadStage = function(n) {
   draw=function(){oldDrawHub();syncHub();};
 })();
 </script>
+<script>
+(function(){
+  var f=document.createElement('div');
+  f.style.cssText='position:fixed;bottom:0;left:0;right:0;padding:6px 14px;text-align:center;font:12px Vazirmatn,Tahoma,sans-serif;color:#8fa0cc;background:rgba(8,13,36,.72);border-top:1px solid #26325c;z-index:9999;pointer-events:none;direction:rtl';
+  f.textContent='NEYRO · نسخهٔ ۰.۱.۱';
+  document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(f);});
+  if(document.readyState!=='loading')document.body.appendChild(f);
+})();
+</script>
